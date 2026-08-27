@@ -1,0 +1,29 @@
+# Project binaries
+/git-lab-saver
+/git-saver
+
+# Go build and test artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+
+# Local Go workspace and environment
+go.work
+go.work.sum
+.env
+.env.*
+
+# Local tools and editors
+.kiro/
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
